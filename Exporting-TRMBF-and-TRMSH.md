@@ -10,7 +10,7 @@ https://github.com/user-attachments/assets/9dd82cf1-d604-4ea1-b922-e2b7d02858a3
 
 Now you can test your models in the game or if you wanna check in blender before anything feel free to test there.
 
-Here's a video where I open the exported model to see if it worked and animations also work.
+Here's a video where I open the exported model to see if it worked and test if animations making sure the rig is working.
 
 https://github.com/user-attachments/assets/4011da7d-716c-4d6a-b9ab-0395d24c4ac7
 
